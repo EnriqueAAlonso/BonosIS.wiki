@@ -1,2 +1,6 @@
 Welcome to the BonosIS wiki!
-Here we will explain what Bonos IS does, we are using it to make a program using Flask, Python and a SQL database.
+A program to keep track of transactions that uses the following technologies:
+* Python
+* Flask
+* HTML
+* SQL
